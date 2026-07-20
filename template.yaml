@@ -1,0 +1,14 @@
+AWSTemplateFormatVersion: '2010-09-09'
+
+Description: Template de exemplo desenvolvido para o desafio da DIO.
+
+Resources:
+
+  BucketExemplo:
+    Type: AWS::S3::Bucket
+
+Outputs:
+
+  BucketName:
+    Description: Nome do bucket criado
+    Value: !Ref BucketExemplo
