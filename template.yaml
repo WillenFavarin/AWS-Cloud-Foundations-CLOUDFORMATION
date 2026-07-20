@@ -1,4 +1,4 @@
-AWSTemplateFormatVersion: '2010-09-09'
+AWSTemplateFormatVersion: '2026-07-19'
 
 Description: Template de exemplo desenvolvido para o desafio da DIO.
 
